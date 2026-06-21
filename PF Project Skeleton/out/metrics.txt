@@ -1,0 +1,20 @@
+# Metrics will be written here after simulation runs
+=== SWITCHBACK RAILS SIMULATION METRICS ===
+
+Total Ticks: 51
+
+--- Train Statistics ---
+Trains Delivered: 5
+Trains Crashed: 2
+Total Scheduled: 13
+Average Wait Time: 0 ticks
+
+--- Switch Statistics ---
+Total Switch Flips: 0
+Signal Violations: 0
+
+--- Efficiency Metrics ---
+Throughput: 9 trains per 100 ticks
+Success Rate: 38.4615%
+Weather: RAIN
+Grid: 50x20

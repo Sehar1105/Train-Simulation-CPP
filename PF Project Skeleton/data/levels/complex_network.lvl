@@ -1,0 +1,44 @@
+NAME: Complex Railway Network
+ROWS: 25
+COLS: 60
+SEED: 77777
+WEATHER: NORMAL
+
+MAP:
+                                                            
+                                                    S-------
+  S---A---+---B---+---C---D                                 
+          |   |   |   |                                     
+          |   |   |   |                             S-------
+  S-------+---D---+---E---D                                 
+          |       |       |                                 
+          |       |       |                         S-------
+  S-------+-------+-------D                                 
+          |       |                                         
+          F       G                                         
+          |       |                                         
+          D       D                                         
+                                                            
+                                                            
+
+SWITCHES:
+A PER_DIR 0 2 2 2 2 STRAIGHT TURN
+B GLOBAL 1 3 3 3 3 STRAIGHT TURN
+C PER_DIR 0 2 2 2 2 STRAIGHT TURN
+D GLOBAL 0 4 4 4 4 STRAIGHT TURN
+E PER_DIR 1 2 2 2 2 STRAIGHT TURN
+F PER_DIR 0 3 3 3 3 STRAIGHT TURN
+G GLOBAL 1 3 3 3 3 STRAIGHT TURN
+
+TRAINS:
+0 2 2 1 0
+4 2 5 1 1
+8 2 8 1 2
+12 52 1 3 3
+16 52 4 3 4
+20 52 7 3 5
+24 10 2 2 6
+28 14 2 2 7
+32 18 2 2 8
+36 22 2 2 9
+

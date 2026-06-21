@@ -1,0 +1,27 @@
+NAME: Medium Level - Crossing Tracks
+ROWS: 15
+COLS: 40
+SEED: 54321
+WEATHER: NORMAL
+
+MAP:
+                                        
+  S---A---+---B---D                     
+          |   |                         
+          |   |                         
+  S-------+---C---D                     
+              |                         
+              |                         
+              D                         
+                                        
+
+SWITCHES:
+A PER_DIR 0 2 2 2 2 STRAIGHT TURN
+B PER_DIR 0 2 2 2 2 STRAIGHT TURN
+C PER_DIR 0 2 2 2 2 STRAIGHT TURN
+
+TRAINS:
+0 2 1 1 0
+3 2 4 1 1
+6 8 4 1 2
+
